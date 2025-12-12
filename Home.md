@@ -1,151 +1,71 @@
 [![Day-Z-Automation-Z-(1).png](https://i.postimg.cc/cC0H7Jh0/Day-Z-Automation-Z-(1).png)](https://postimg.cc/PpVTTT0R)
 
-DayZ Weekend Raids Automated
-Overview
+## What is DayZ AutomationZ?
 
-DayZ Weekend Raids Automated is a server-side automation system that enables and disables base raiding automatically based on configurable schedules.
-It is designed for servers that want PvE-focused gameplay during the week and controlled raiding during weekends.
+**DayZ AutomationZ** is a collection of server-side automation tools for DayZ that help server owners manage rules, schedules, and gameplay logic automatically.
 
-No manual admin intervention is required once configured.
+The goal of AutomationZ is to reduce manual admin work by letting the server enforce rules and systems based on time, conditions, or configuration instead of constant staff intervention.
 
-Features
+AutomationZ projects run entirely on the server and do not require client-side mods or Workshop subscriptions unless explicitly stated.
 
-Automatically enables raiding during configured raid windows
+---
 
-Automatically disables raiding outside raid times
+## What AutomationZ Does
 
-Fully server-side (no client mod required)
+DayZ AutomationZ focuses on automating repetitive or rule-based server tasks, such as:
 
-Works with vanilla and modded servers
+- Enabling and disabling gameplay features based on time schedules
+- Automating raid windows (for example, weekend-only raiding)
+- Enforcing PvE and PvP rules without manual admin action
+- Managing server logic through configuration instead of live moderation
+- Providing predictable and fair systems for players
 
-Customizable raid days and times
+Each project is designed to be lightweight, transparent, and easy to integrate into existing servers.
 
-Reduces admin workload
+---
 
-Clear and predictable raid rules for players
+## Key Principles
 
-How It Works
+- **Server-side only**  
+  AutomationZ tools run in the mission or server script environment.
 
-The system checks the server time and compares it against the configured raid schedule.
+- **No client downloads required**  
+  Players do not need to install mods to benefit from the automation.
 
-During raid hours
+- **Config-driven behavior**  
+  Server owners control behavior through configuration files.
 
-Base damage is allowed
+- **Fair and predictable gameplay**  
+  Rules are enforced consistently and automatically.
 
-Raiding is enabled
+- **Admin workload reduction**  
+  Less manual toggling, fewer disputes, and clearer rule enforcement.
 
-Outside raid hours
+---
 
-Base damage is blocked
+## Typical Use Cases
 
-Raiding is disabled
+- Weekend-only raiding servers
+- PvE-focused servers with limited PvP windows
+- Community servers with strict rule schedules
+- Servers that want automation instead of constant admin presence
 
-This ensures fair play and prevents offline raiding outside agreed times.
+---
 
-Typical Use Case
+## Philosophy
 
-This mod is ideal for servers with rules like:
+AutomationZ is built around the idea that a well-configured server should enforce its own rules.  
+Admins should manage communities — not flip switches every weekend.
 
-PvE during weekdays
+---
 
-Raiding only on weekends
+## Who Is It For?
 
-Limited raid windows per day
+- DayZ server owners
+- Community administrators
+- Modders building server-side systems
+- Servers aiming for structured, rule-driven gameplay
 
-Community-friendly survival servers
+---
 
-Example:
-
-Raiding allowed:
-Friday 18:00 → Sunday 22:00
-
-Installation
-
-Download or clone the repository
-
-Upload the mod folder to your server
-
-Add the mod to your server startup parameters
-
-Restart the server
-
-Example startup parameter:
-
--mod=@DayZ_Weekend_Raids_Automated
-
-Configuration
-
-The configuration file allows you to define:
-
-Raid start day(s)
-
-Raid end day(s)
-
-Start and end times
-
-Timezone behavior (server time)
-
-Typical settings include:
-
-Weekend-only raids
-
-Evening-only raids
-
-Custom community schedules
-
-Make sure to restart the server after changing the configuration.
-
-Server-Side Only
-
-This mod is server-side only:
-
-Players do not need to download anything
-
-Works transparently in the background
-
-Safe for public servers
-
-Compatibility
-
-Compatible with:
-
-Vanilla base building
-
-BaseBuildingPlus
-
-Expansion Base Building
-
-Most base-damage-based raiding systems
-
-If your raiding system relies on damage events, this mod will work.
-
-Best Practices
-
-Clearly communicate raid times to players
-
-Combine with server notifications or Discord announcements
-
-Test the schedule locally before deploying live
-
-Keep raid windows consistent to avoid confusion
-
-Troubleshooting
-
-If raiding does not enable or disable correctly:
-
-Verify server time and timezone
-
-Check configuration syntax
-
-Confirm the mod is loaded correctly
-
-Check server logs for script errors
-
-License
-
-Refer to the repository license file for usage and redistribution terms.
-
-Credits
-
-Created and maintained by DayZ-AutomationZ.
-Community feedback and contributions are welcome.
+DayZ AutomationZ is not a single mod, but a growing set of automation systems designed to make DayZ servers more stable, fair, and easier to manage.
