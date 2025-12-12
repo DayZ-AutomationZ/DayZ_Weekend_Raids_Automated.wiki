@@ -1,1 +1,1 @@
-Welcome to the DayZ_Weekend_Raids_Automated wiki!
+![alt](https://postimg.cc/PpVTTT0R)
